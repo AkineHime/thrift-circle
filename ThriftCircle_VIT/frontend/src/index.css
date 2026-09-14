@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  /* Same violet + lime identity, pushed to full saturation — bolder, not a new hue */
+  --color-primary-50: #f5ebff;
+  --color-primary-100: #e9d1ff;
+  --color-primary-200: #d4a8ff;
+  --color-primary-300: #b978fa;
+  --color-primary-400: #9c4ff5;
+  --color-primary-500: #7f22e6;
+  --color-primary-600: #6413c2;
+  --color-primary-700: #4d0f96;
+  --color-primary-800: #380b6e;
+  --color-primary-900: #26074a;
+  --color-primary-950: #150430;
+
+  --color-accent-50: #f4ffdb;
+  --color-accent-100: #e4ffab;
+  --color-accent-200: #cdff6b;
+  --color-accent-300: #aef01f;
+  --color-accent-400: #8fd400;
+  --color-accent-500: #71ab00;
+  --color-accent-600: #588600;
+  --color-accent-700: #436600;
+  --color-accent-800: #304a00;
+  --color-accent-900: #253800;
+
+  --animate-fade-in-up: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-glow-in: glow-in 1.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-scroll-hint: scroll-hint 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+
+  @keyframes fade-in-up {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes glow-in {
+    0% { opacity: 0; filter: blur(12px); letter-spacing: 0.3em; }
+    60% { opacity: 1; filter: blur(2px); }
+    100% { opacity: 1; filter: blur(0); letter-spacing: normal; }
+  }
+
+  @keyframes scroll-hint {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(5px); }
+    100% { transform: translateY(0); }
+  }
+}
